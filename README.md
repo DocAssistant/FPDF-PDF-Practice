@@ -2,7 +2,7 @@
 
 **Find a comment, add a note, save a copy.** A two-page reading room proposal with one real PDF highlight and a searchable comment. The floor plan and review are fictional. You can try a PDF editor without sharing a personal document.
 
-[Download the practice PDF](https://raw.githubusercontent.com/DocAssistant/FPDF-PDF-Practice/main/quiet-zone.pdf) · [Open FPDF Online Editor](https://fpdf.app/online/en/?utm_source=github&utm_medium=referral&utm_campaign=fpdf_practice&utm_content=quiet_zone)
+[Download the practice PDF](https://github.com/DocAssistant/FPDF-PDF-Practice/releases/download/v1.0/quiet-zone.pdf) · [Open FPDF Online Editor](https://fpdf.app/online/en/?utm_source=github&utm_medium=referral&utm_campaign=fpdf_practice&utm_content=quiet_zone)
 
 ## Can you find the reviewer’s note?
 
@@ -16,7 +16,7 @@ If your browser sends the PDF to Downloads, check the newest copy there. Printin
 
 ## PDF 批注练习
 
-[下载双页练习文件](https://raw.githubusercontent.com/DocAssistant/FPDF-PDF-Practice/main/quiet-zone.pdf) · [打开 FPDF 在线编辑器](https://fpdf.app/online/zh-cn/)
+[下载双页练习文件](https://github.com/DocAssistant/FPDF-PDF-Practice/releases/download/v1.0/quiet-zone.pdf) · [打开 FPDF 在线编辑器](https://fpdf.app/online/zh-cn/)
 
 1. 打开练习文件，在批注面板中搜索 `quiet zone`。仅搜索页面正文可能找不到这条批注。
 2. 选择匹配项，检查是否跳到第二页靠窗座位的高亮句子。
