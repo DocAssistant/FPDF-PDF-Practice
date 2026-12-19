@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find a hidden PDF comment and check your saved copy | FPDF practice</title>
+<meta name="description" content="Try a two-page sample PDF with a real highlight and comment. Learn how to find a review note, reply with a new annotation and verify it after saving.">
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 6vw;max-width:1040px;color:#182448;background:#f6f7fb;font:17px/1.6 system-ui}header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header strong{color:#443ad4;letter-spacing:.06em}select,a{font:inherit;color:#463ac6}select{background:white;border:1px solid #ccc;border-radius:9px;padding:6px}main{margin:5vh 0}h1{font-size:clamp(34px,6vw,62px);letter-spacing:-.04em;line-height:1.14;max-width:790px;margin-bottom:18px}p{max-width:700px;color:#485678}section{border-radius:22px;background:white;border:1px solid #dce1ef;padding:clamp(18px,4vw,38px);margin:30px 0}label{display:flex;gap:14px;padding:17px 0;border-bottom:1px solid #e5e8f5}input{width:21px;height:21px;flex-shrink:0;accent-color:#4235d1}progress{width:100%;accent-color:#4235d1}nav a{display:inline-block;text-decoration:none;padding:12px 18px;border:1px solid #463ac6;border-radius:11px;margin:6px 8px 0 0}nav a:first-child{background:#463ac6;color:white}footer,small{font-size:14px;color:#536281}
+</style>
+<header><strong>FPDF / PRACTICE</strong><select aria-label="Language"><option value="en">English</option><option value="zh">简体中文</option><option value="es">Español</option></select></header>
+<main>
+<h1>Can you find the note that text search misses?</h1>
+<p>Practice on a fictional reading room plan. Use this sample instead of a private document.</p>
+<nav><a href="quiet-zone.pdf" download>Download practice PDF</a><a href="https://fpdf.app/online/en/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=fpdf_practice&amp;utm_content=quiet_zone" target="_blank" rel="noopener">Open FPDF Online ↗</a></nav>
+<section><strong id="count" aria-live="polite">0 / 3</strong><progress max="3" value="0"></progress>
+<label><input type="checkbox"><span>Open quiet-zone.pdf. Search the Annotations panel for “quiet zone”.</span></label>
+<label><input type="checkbox"><span>Jump to the highlighted window seats on page 2. Add a note suggesting a place for a group table.</span></label>
+<label><input type="checkbox"><span>Save a new copy. Close and reopen it. Check that both comments are present.</span></label>
+<p id="tip">If the note disappears, check the newest file in Downloads. Printing to PDF can flatten comments.</p></section>
+<small>Checks stay on this page. They are not submitted as successful edits.</small></main>
+<footer><a href="https://github.com/DocAssistant/FPDF-PDF-Practice">GitHub · FPDF-PDF-Practice</a><a href="https://fpdf.app/privacy">Privacy</a></footer>
+<script>
+const q=s=>document.querySelector(s),items=[...document.querySelectorAll('h1,main>p,nav a,label span,#tip,small')]
+const words={en:items.map(e=>e.textContent),zh:['正文搜不到的批注，你能找到吗？','用虚构的阅览室平面图练习，无需提供自己的文件。','下载双页练习 PDF','打开 FPDF 在线编辑器 ↗','打开 quiet-zone.pdf，在批注面板搜索 quiet zone。','跳到第 2 页靠窗座位的高亮位置，添加一条便笺，建议小组桌放在哪里。','另存为新副本，关闭后重新打开，确认两条批注都还在。','找不到新便笺？检查下载目录里的最新副本。打印成 PDF 可能让批注无法继续编辑。','勾选只保留在本页，不会上报为编辑成功。'],es:['¿Puedes encontrar el comentario oculto?','Practica con el plano ficticio de una sala de lectura sin usar tus propios documentos.','Descargar PDF de práctica','Abrir FPDF en línea ↗','Abre quiet-zone.pdf y busca «quiet zone» en el panel de anotaciones.','Ve al texto resaltado en la página 2 y añade una nota para sugerir dónde colocar una mesa de grupo.','Guarda una copia nueva. Ciérrala, vuelve a abrirla y comprueba que siguen los dos comentarios.','Comprueba la copia más reciente en Descargas. Imprimir como PDF puede aplanar los comentarios.','Las casillas solo se usan en esta página y no cuentan como ediciones.']}
+function update(){const n=document.querySelectorAll('input:checked').length;q('progress').value=n;q('#count').textContent=n+' / 3'}
+function lang(){const l=q('select').value;document.documentElement.lang=l;items.forEach((e,i)=>e.textContent=words[l][i]);document.title=words[l][0]+' | FPDF'}
+q('select').value=Object.hasOwn(words,navigator.language.slice(0,2))?navigator.language.slice(0,2):'en';lang();q('select').onchange=lang;document.onchange=update
+</script></html>

@@ -4,6 +4,8 @@
 
 [Download the practice PDF](https://github.com/DocAssistant/FPDF-PDF-Practice/releases/download/v1.0/quiet-zone.pdf) · [Open FPDF Online Editor](https://fpdf.app/online/en/?utm_source=github&utm_medium=referral&utm_campaign=fpdf_practice&utm_content=quiet_zone)
 
+[Interactive checklist · English / 中文 / Español](https://docassistant.github.io/FPDF-PDF-Practice/)
+
 ## Can you find the reviewer’s note?
 
 1. Open `quiet-zone.pdf` in an editor that supports PDF comments.
